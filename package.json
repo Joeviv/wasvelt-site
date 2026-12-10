@@ -9,11 +9,11 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/sitemap": "3.7.4",
+    "@astrojs/sitemap": "3.7.7",
     "@fontsource/lato": "^5.3.0",
-    "astro": "7.4.7",
-    "prettier": "^3.9.10",
-    "sharp": "^0.35.5"
+    "astro": "7.4.14",
+    "prettier": "^3.10.1",
+    "sharp": "^0.35.6"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
