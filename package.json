@@ -9,10 +9,10 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/sitemap": "3.7.7",
+    "@astrojs/sitemap": "3.7.8",
     "@fontsource/lato": "^5.3.1",
-    "astro": "7.4.14",
-    "prettier": "^3.10.2",
+    "astro": "7.5.3",
+    "prettier": "^3.10.3",
     "sharp": "^0.35.6"
   },
   "pnpm": {
